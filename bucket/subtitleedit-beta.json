@@ -1,16 +1,16 @@
 {
-    "version": "5.6.0-beta9",
+    "version": "5.6.0-beta10",
     "description": "Video subtitles editor",
     "homepage": "https://www.nikse.dk/subtitleedit/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.6.0-beta9/SubtitleEdit-Windows-x64.zip",
-            "hash": "d0d335f097dd8fe2f6bd0018ac82d44e1275084509f4ef6385a964228d4b64f6"
+            "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.6.0-beta10/SubtitleEdit-Windows-x64.zip",
+            "hash": "39e451d4219aadb4e2c247f83be1eff6fe662906aa1dfd098ab1c7003952d598"
         },
         "arm64": {
-            "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.6.0-beta9/SubtitleEdit-Windows-ARM64.zip",
-            "hash": "e124f487e32f641350cb6f8927b32d073081edc91ae210a50e1dd1923d06276c"
+            "url": "https://github.com/SubtitleEdit/subtitleedit/releases/download/v5.6.0-beta10/SubtitleEdit-Windows-ARM64.zip",
+            "hash": "b92926509812c4cce02c6ce6f3499d74ee3a1ddca932d5958c7c99a4348a0061"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\Settings.json\")) { New-Item \"$dir\\Settings.json\" | Out-Null }",
